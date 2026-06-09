@@ -1,0 +1,6 @@
+{
+  "name": "Brother's Cafe",
+  "description": "Brother's Cafe: Aesthetic restaurant app with easy table and event booking, online menu ordering, order status tracking, loyalty points program, and secure payment simulation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
